@@ -343,7 +343,7 @@ msgid "Unknown benchmark ``%s''\n"
 msgstr "Benchmark inconnu ``%s''\n"
 
 msgid "Don't know what to do. Exiting."
-msgstr "Quefaire. Sortir."
+msgstr "Que faire. Sortir."
 
 msgid "(None)"
 msgstr "(Aucun)"
@@ -539,19 +539,19 @@ msgid "_Toolbar"
 msgstr "_Barre d'outils"
 
 msgid "_Theme"
-msgstr "_Theme"
+msgstr "_Thème"
 
 msgid "Disable Theme"
-msgstr "Désactiver le thème"
+msgstr "Aucun thème"
 
 msgid "Theme Motherboard"
-msgstr "Carte mère thématique"
+msgstr "Thème Carte mère"
 
 msgid "Theme Graffiti"
-msgstr "Thème : Graffiti"
+msgstr "Thème Graffiti"
 
 msgid "Theme Anime PC"
-msgstr "Thème anime pour PC"
+msgstr "Thème PC Manga"
 
 msgid "Theme Tux Star"
 msgstr "Thème Tux Star"
@@ -560,7 +560,7 @@ msgid "Theme PixArt"
 msgstr "Thème PixArt"
 
 msgid "Theme Silicon"
-msgstr "Thème : silicium"
+msgstr "Thème silicium"
 
 msgid "_Refresh"
 msgstr "_Rafraichir"
@@ -907,7 +907,7 @@ msgid "Threads Available"
 msgstr "Sujets disponibles"
 
 msgid "OpenGL Renderer"
-msgstr "OpenGL Rendu"
+msgstr "Rendu OpenGL"
 
 msgid "Memory"
 msgstr "Mémoire"
@@ -961,8 +961,8 @@ msgid "FPU FFT"
 msgstr "Test FPU FFT"
 
 msgid "FPU Raytracing (Single-thread)"
-msgstr ""
-"Raytracing par l’unité de calcul en virgule flottante (en mode monothread)"
+msgstr "FPU Ray Tracing (Single-thread)"
+
 
 msgid "Internal Network Speed"
 msgstr "Vitesse du réseau interne"
@@ -1008,8 +1008,7 @@ msgstr "Mémoire cache/Mémoire vive"
 
 msgid "Results in events/second. Higher is better."
 msgstr ""
-"Résultats des événements/secondes. Plus c'est élevé, meilleur est le "
-"résultat.résultat."
+"Résultats des événements/secondes. Plus c'est élevé, meilleur est le résultat."
 
 msgid "Results in MiB/second. Higher is better."
 msgstr "Résultats en MiB/seconde. Plus c'est élevé, meilleur est le résultat."
@@ -1024,7 +1023,7 @@ msgid ""
 "Results in HIMarks. Higher is better.\n"
 "Many Desktop Environments only uses software."
 msgstr ""
-"Résultats en HIMarks. Plus la valeur est élevée, mieux c'est.\n"
+"Résultats par HIMarks. Plus la valeur est élevée, mieux c'est.\n"
 "De nombreux environnements de bureau n'utilisent que le rendu logiciel."
 
 msgid "Results in MB/s. Higher is better."
@@ -1189,7 +1188,7 @@ msgid "CMake"
 msgstr "CMake"
 
 msgid "Gambas3 IDE"
-msgstr "Environnement de développement intégré Gambas3"
+msgstr "IDE Gambas3"
 
 msgid "Radare2"
 msgstr "Radare2"
@@ -1346,7 +1345,7 @@ msgid "Logo"
 msgstr "Logo"
 
 msgid "belongs to distro and may be reg. trademark"
-msgstr "appartient à la distribution et possiblement une marque déposée"
+msgstr "appartient à la distribution et possiblement pour une marque déposée"
 
 msgid "Root Only System"
 msgstr "Accès Root seulement"
@@ -1409,7 +1408,7 @@ msgid "SELinux status"
 msgstr "Statut de SELinux"
 
 msgid "Landlock ABI version"
-msgstr "Version de l’ABI de Landlock"
+msgstr "Version de l’ABI Landlock"
 
 msgid "CPU Vulnerabilities"
 msgstr "Vulnérabilités du CPU"
@@ -1430,7 +1429,7 @@ msgid "Available Languages"
 msgstr "Langues disponibles"
 
 msgid "Language Code"
-msgstr "Langage Code"
+msgstr "Code de Langage"
 
 msgid "Mounted File Systems"
 msgstr "Systèmes de fichiers montés"
@@ -1558,7 +1557,7 @@ msgid "%0.1f %s available to Linux"
 msgstr "%0.1f %s disponible(s) pour Linux"
 
 msgid "GiB"
-msgstr "Go (langage de programmation)"
+msgstr "GiB"
 
 msgid "KiB"
 msgstr "Ko"
@@ -1885,10 +1884,10 @@ msgid "Used Memory"
 msgstr "Mémoire utilisée"
 
 msgid "Version Magic"
-msgstr "Version magique"
+msgstr "Version Installée"
 
 msgid "In Linus' Tree"
-msgstr "Dans l'arbre de Linus"
+msgstr "Dans l'arborescence Linus"
 
 msgid "Retpoline Enabled"
 msgstr "Retpoline activé"
@@ -2007,7 +2006,7 @@ msgid "USB Devices"
 msgstr "Périphériques USB"
 
 msgid "Firmware"
-msgstr "Logiciel intégré"
+msgstr "Firmware"
 
 msgid "Battery"
 msgstr "Batterie"
@@ -2028,7 +2027,7 @@ msgid "Resources"
 msgstr "Ressources"
 
 msgid "Released"
-msgstr "Sorti"
+msgstr "Sortie"
 
 msgid "Release Date"
 msgstr "Date de sortie"
@@ -2064,7 +2063,7 @@ msgid "Update EDID vendor codes"
 msgstr "Mettre à jour les codes fournisseurs EDID"
 
 msgid "Update IEEE OUI vendor codes"
-msgstr "Mettre à jour les codes fournisseurs IEEE OUI"
+msgstr "Mettre à jour les codes fournisseurs IEEE"
 
 msgid "Update SD card manufacturer information"
 msgstr "Mettre à jour les informations des fabricants de cartes SD"
@@ -2126,7 +2125,7 @@ msgstr "Instruction SWP (lecture-modification-écriture atomique)"
 #. !/flag:half
 msgctxt "arm-flag"
 msgid "Half-word loads and stores"
-msgstr "Chargements et stockages de demi-mots"
+msgstr "Chargements et stockages 16bits"
 
 #. !/flag:thumb
 msgctxt "arm-flag"
@@ -2146,7 +2145,7 @@ msgstr "32 bits x 32 bits -> multiplication sur 64 bits"
 #. !/flag:fpa
 msgctxt "arm-flag"
 msgid "Floating point accelerator"
-msgstr "Accélérateur de calcul en virgule flottante"
+msgstr "Accélérateur en virgule flottante"
 
 #. !/flag:vfp
 msgctxt "arm-flag"
@@ -2159,7 +2158,7 @@ msgstr ""
 msgctxt "arm-flag"
 msgid "DSP extensions (the 'e' variant of the ARM9 CPUs, and all others above)"
 msgstr ""
-"Extensions DSP (la variante « e » des processeurs ARM9, et toutes les autres "
+"Extensions DSP (la variante « e » des cpu ARM9, et toutes les autres "
 "versions plus récentes)"
 
 #. !/flag:java
@@ -2416,7 +2415,7 @@ msgid "Logical CPU Config"
 msgstr "Configuration des processeurs logiques"
 
 msgid "Socket:Core"
-msgstr "Socket : cœur"
+msgstr "Socket: Cœur"
 
 #, c-format
 msgid ""
@@ -2435,7 +2434,7 @@ msgstr ""
 "Capacité=%s / %s (%.2f%%)\n"
 "Technologie=%s (%s)\n"
 "Fabriquant=%s\n"
-"Modele=%s\n"
+"Modèle=%s\n"
 "Numéro de série=%s\n"
 
 #, c-format
